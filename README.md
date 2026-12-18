@@ -19,8 +19,8 @@ Binary Exploitation · Cloud Security · Active Directory & Red Teaming · Threa
 
 | Phase | Focus | Duration | Status |
 | :---: | :--- | :---: | :---: |
-| **0** | **Setup & Mindset** | Month 1 | 🔄 **In Progress (50%)** |
-| **A** | **Core Foundations** | Month 2–3 | ⏳ Upcoming |
+| **0** | **Setup & Mindset** | Month 1 | 🔄 **In Progress (88%)** |
+| **A** | **Core Foundations** | Month 2–3 | 🔄 **In Progress (98%)** |
 | **B** | **Scripting & Recon** | Month 4–5 | ⏳ Upcoming |
 | **C** | **Web Pentesting** | Month 6–8 | ⏳ Upcoming |
 | **D** | **Exploit Development** | Month 9–11 | ⏳ Upcoming |

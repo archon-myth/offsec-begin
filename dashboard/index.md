@@ -2,23 +2,21 @@
 
 ---
 
-## 🎯 Current Mission Status (Phase 0 — Setup Complete: 50%)
+## 🎯 Current Mission Status (Phase A — Core Foundations: 98%)
 
 > [!TIP]
-> **Active Focus:** Phase 0 — Setup & Mindset (Month 1)  
-> **Progress:** [█████░░░░░] 50% (Lab Setup Complete · Theory & Legal Framework Pending)  
-> **Status:** 🔄 **In Progress** | **Last Updated:** 2026-11-08  
+> **Active Focus:** Phase A — Core Foundations (Month 2–3)  
+> **Progress:** [██████████] 98% (Phase 1 & 2 Complete · Networking 5/5 Modules Done)  
+> **Status:** 🔄 **In Progress** | **Last Updated:** 2026-12-18  
 > **Full Tracker Details:** [[phase-tracker|เปิดดูตาราง Phase Tracker แบบละเอียด]]  
 >  
-> **✅ 1. สภาพแวดล้อม Lab และสถาปัตยกรรมระบบ (พร้อมรบ 100%):**  
-> - VirtualBox Kali Linux Golden Baseline (Golden_Base_Clean) & Windows 11 Lab  
-> - External SSD Storage Architecture (D:\\Engine, D:\\Security, E:\\Active_Labs) เชื่อมต่อเรียบร้อย  
-> - ระบบ Shared Clipboard และ Drag-and-Drop ใช้งานได้ทั้ง 2 ทิศทาง  
-> - เอกสารคู่มือระบบปฏิบัติการ: [[phase-0-setup/notes/Setup-VirtualBox|Setup-VirtualBox]] และ [[phase-0-setup/notes/Setup-HybridSSD|Setup-HybridSSD]]  
+> **✅ 1. พื้นฐานที่จบแล้ว (Completed):**  
+> - Lab Baseline: VirtualBox Kali Linux (`Golden_Base_Clean`), Windows 11 Lab, External SSD (`D:\Engine`, `D:\Security`, `E:\Active_Labs`)  
+> - Phase A Notes (4/4 เล่ม): [[phase-a-foundations/notes/linux-fundamentals|linux-fundamentals]], [[phase-a-foundations/notes/bash-scripting-mastery|bash-scripting-mastery]], [[phase-a-foundations/notes/linux-internals-and-security|linux-internals-and-security]] (8/8 Modules), และ [[phase-a-foundations/notes/networking-packet-mechanics|networking-packet-mechanics]] (5/5 Modules)  
 >  
-> **⏳ 2. ทฤษฎีและกรอบปฏิบัติการ (Next Actions — กำลังดำเนินการ):**  
-> - เริ่มต้นบันทึกเนื้อหาลงในสมุดเล่มแรก: [[phase-a-foundations/notes/linux-fundamentals|linux-fundamentals]]  
-> - ศึกษากรอบ พ.ร.บ. คอมพิวเตอร์ และจริยธรรมควบคู่กับการทดลองบน Lab
+> **⏳ 2. เป้าหมายถัดไป (Next Actions):**  
+> - ปิด Phase A Gate: **Bash Scanner / Automation Scripts** + Cold Recall Phase 2 (`Networking & Packet Mechanics`)  
+> - เริ่ม Phase 3 (`Recon & Core Toolchains`): `3.1` Nmap & OSINT + TryHackMe Pre-Security ควบคู่ Lab
 
 ---
 
