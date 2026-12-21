@@ -19,11 +19,13 @@ Standardized GitHub-ready templates for study notes, lab writeups, recon checkli
 
 | File | Purpose | When to Use |
 | :--- | :--- | :--- |
+| [template-roe-scope.md](template-roe-scope.md) | Rules of Engagement (RoE) & scope brief | Before active testing — written authorization, scope & escalation |
 | [template-recon-checklist.md](template-recon-checklist.md) | Checkbox-driven recon & enumeration methodology | Starting any authorized lab, box, or engagement |
 | [template-lab-writeup.md](template-lab-writeup.md) | Multi-stage full-box writeup (THM / HTB / labs) | Documenting foothold → privesc → lessons learned |
 | [template-ctf-writeup.md](template-ctf-writeup.md) | Per-challenge CTF writeup (category-tagged) | Single CTF challenge (web / pwn / crypto / rev / forensics) |
 | [template-exploit-dev-log.md](template-exploit-dev-log.md) | Dated exploit-development running log | Developing a PoC from vulnerability to reliable exploit |
 | [template-vuln-finding.md](template-vuln-finding.md) | Atomic single-vulnerability finding card | Building reusable findings inside reports |
+| [template-bug-bounty-report.md](template-bug-bounty-report.md) | Concise, triage-ready bug bounty report | Submitting findings to HackerOne / Bugcrowd / Intigriti |
 | [template-pentest-report.md](template-pentest-report.md) | Client-facing penetration-test report | Formal assessment / portfolio engagement report |
 | [template-redteam-report.md](template-redteam-report.md) | Red-team / adversary-emulation report | ATT&CK kill-chain and objective-based engagements |
 

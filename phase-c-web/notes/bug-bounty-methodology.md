@@ -3,7 +3,7 @@
 # 💰 Bug Bounty Hunting Methodology & Triage
 
 > **Phase:** [Phase C — Web Pentesting](../) | **Tags:** `#bugbounty` `#hackerone` `#bugcrowd` `#reporting`  
-> **Log Companion:** [bug-bounty-log.md](../../dashboard/bug-bounty-log.md) | **Status:** ⏳ Upcoming
+> **Log Companion:** [bug-bounty-log.md](../../dashboard/bug-bounty-log.md) | **Report Template:** [template-bug-bounty-report.md](../../templates/template-bug-bounty-report.md) | **Status:** ⏳ Upcoming
 
 ---
 
