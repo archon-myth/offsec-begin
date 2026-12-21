@@ -1,7 +1,9 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # ⚔️ Burp Suite Professional & Community Mastery
 
-> **Phase:** [phase-c-web](../) | **Tags:** `#burp` `#proxy` `#repeater` `#intruder`  
-> **Core Tool:** Burp Suite for Web Exploitation
+> **Phase:** [Phase C — Web Pentesting](../) | **Tags:** `#burp` `#proxy` `#repeater` `#intruder`  
+> **Core Tool:** Burp Suite for Web Exploitation | **Status:** ⏳ Upcoming
 
 ---
 

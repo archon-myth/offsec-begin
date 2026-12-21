@@ -26,7 +26,9 @@
 | :--- | :--- |
 | **Phase Tracker** | [phase-tracker.md](phase-tracker.md) — ความคืบหน้าระดับ Phase, เปอร์เซ็นต์, และ KPI Gates |
 | **Bug Bounty Log** | [bug-bounty-log.md](bug-bounty-log.md) — บันทึกผลการล่าช่องโหว่และ Bug Bounty |
-| **All Templates** | [templates/](../templates/) — 7 แม่แบบรายงานและบันทึกแล็บมาตรฐาน (Standard Security Reporting) |
+| **Docs Style Guide** | [DOCS-STYLE-GUIDE.md](../templates/DOCS-STYLE-GUIDE.md) — มาตรฐานเขียนโน้ต GitHub (Hub-and-Spoke, Alerts, Tables) |
+| **Study Note Template** | [template-study-note.md](../templates/template-study-note.md) — แม่แบบ Hub & Module Spoke สำหรับ Phase A–H |
+| **All Templates** | [templates/](../templates/) — แม่แบบรายงานและบันทึกแล็บมาตรฐาน (Standard Security Reporting) |
 
 ---
 

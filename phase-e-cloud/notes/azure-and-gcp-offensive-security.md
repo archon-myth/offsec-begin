@@ -1,7 +1,9 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # ☁️ Azure & Google Cloud Platform (GCP) OffSec
 
-> **Phase:** [phase-e-cloud](../) | **Tags:** `#azure` `#gcp` `#entra-id` `#cloud`  
-> **Focus:** Entra ID, Service Principals, GCP IAM, Microservices
+> **Phase:** [Phase E — Cloud Offensive Security](../) | **Tags:** `#azure` `#gcp` `#entra-id` `#cloud`  
+> **Focus:** Entra ID, Service Principals, GCP IAM, Microservices | **Status:** ⏳ Upcoming
 
 ---
 

@@ -1,7 +1,9 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # 🌟 Professional Portfolio & GitHub Presence
 
-> **Phase:** `Phase G — Professionalization` | **Tags:** `#portfolio` `#github` `#branding` `#career`  
-> **Goal:** ทำให้ผลงานเชิงประจักษ์มองเห็นได้ชัดเจนสำหรับนายจ้างสาย Security
+> **Phase:** [Phase G — Professionalization & Portfolio](../) | **Tags:** `#portfolio` `#github` `#branding` `#career`  
+> **Goal:** ทำให้ผลงานเชิงประจักษ์มองเห็นได้ชัดเจนสำหรับนายจ้างสาย Security | **Status:** ⏳ Upcoming
 
 ---
 

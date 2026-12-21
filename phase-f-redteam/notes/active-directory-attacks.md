@@ -1,7 +1,12 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # 🏰 Active Directory Architecture & Exploitation Tradecraft
 
-> **Phase:** `Phase F — Red Teaming & Active Directory` | **Tags:** `#active-directory` `#redteam` `#kerberos` `#ad-attacks`  
+> **Phase:** [Phase F — Red Teaming & Active Directory](../) | **Tags:** `#active-directory` `#redteam` `#kerberos` `#ad-attacks`  
 > **Status:** ⏳ Upcoming | **Focus:** Windows Domain Controller, Kerberos Authentication, Kerberoasting & GPO
+
+> [!NOTE]
+> **Standard:** โน้ตนี้ยังอยู่ในเกณฑ์ไฟล์เดียว (`<= ~350 บรรทัด`) — เมื่อเนื้อหาโตเกิน `350 บรรทัด` ให้แยกเป็น Hub-and-Spoke (`<topic>/01-...md`) ตาม [`DOCS-STYLE-GUIDE.md`](../../templates/DOCS-STYLE-GUIDE.md)
 
 ---
 

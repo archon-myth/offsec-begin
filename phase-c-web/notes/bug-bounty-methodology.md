@@ -1,7 +1,9 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # 💰 Bug Bounty Hunting Methodology & Triage
 
-> **Phase:** [phase-c-web](../) | **Tags:** `#bugbounty` `#hackerone` `#bugcrowd` `#reporting`  
-> **Log Companion:** `dashboard/bug-bounty-log.md`
+> **Phase:** [Phase C — Web Pentesting](../) | **Tags:** `#bugbounty` `#hackerone` `#bugcrowd` `#reporting`  
+> **Log Companion:** [bug-bounty-log.md](../../dashboard/bug-bounty-log.md) | **Status:** ⏳ Upcoming
 
 ---
 

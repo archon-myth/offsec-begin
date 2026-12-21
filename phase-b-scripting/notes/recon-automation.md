@@ -1,7 +1,12 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # 🛰️ Reconnaissance & Target Footprinting Automation
 
-> **Phase:** `Phase B — Scripting & Recon` | **Tags:** `#recon` `#nmap` `#osint` `#burp` `#hydra`  
+> **Phase:** [Phase B — Scripting & Recon](../) | **Tags:** `#recon` `#nmap` `#osint` `#burp` `#hydra`  
 > **Status:** ⏳ Upcoming | **Focus:** Network Discovery, Service Enumeration, Web Interception & Brute-force
+
+> [!NOTE]
+> **Standard:** โน้ตนี้ยังอยู่ในเกณฑ์ไฟล์เดียว (`<= ~350 บรรทัด`) — เมื่อเนื้อหาโตเกิน `350 บรรทัด` ให้แยกเป็น Hub-and-Spoke (`<topic>/01-...md`) ตาม [`DOCS-STYLE-GUIDE.md`](../../templates/DOCS-STYLE-GUIDE.md)
 
 ---
 

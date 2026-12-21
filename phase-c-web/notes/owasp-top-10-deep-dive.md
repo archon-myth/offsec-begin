@@ -1,7 +1,9 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # 🕷️ OWASP Top 10 Vulnerabilities Deep Dive
 
-> **Phase:** [phase-c-web](../) | **Tags:** `#owasp` `#sqli` `#xss` `#ssrf` `#idor` `#rce`  
-> **Target:** eJPT / PortSwigger Web Security Academy Master
+> **Phase:** [Phase C — Web Pentesting](../) | **Tags:** `#owasp` `#sqli` `#xss` `#ssrf` `#idor` `#rce`  
+> **Target:** eJPT / PortSwigger Web Security Academy Master | **Status:** ⏳ Upcoming
 
 ---
 

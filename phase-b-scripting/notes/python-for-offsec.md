@@ -1,7 +1,9 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # 🐍 Python for Offensive Security & Automation
 
-> **Phase:** [phase-b-scripting](../) | **Tags:** `#python` `#scripting` `#sockets` `#requests` `#pwntools`  
-> **Objective:** เขียน Toolchain อัตโนมัติช่วยเจาะระบบและสร้าง Exploit Wrappers เองได้
+> **Phase:** [Phase B — Scripting & Recon](../) | **Tags:** `#python` `#scripting` `#sockets` `#requests` `#pwntools`  
+> **Objective:** เขียน Toolchain อัตโนมัติช่วยเจาะระบบและสร้าง Exploit Wrappers เองได้ | **Status:** ⏳ Upcoming
 
 ---
 

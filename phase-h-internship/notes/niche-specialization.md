@@ -1,7 +1,9 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # 🎯 Niche Specialization: Finding Your Edge
 
-> **Phase:** [phase-h-internship](../) | **Tags:** `#niche` `#specialization` `#career`  
-> **Philosophy:** คนที่เก่งทุกอย่างแบบกว้างๆ สู้คนที่ลึกเป็นพิเศษในจุดใดจุดหนึ่งไม่ได้
+> **Phase:** [Phase H — Internship Niche Sprint](../) | **Tags:** `#niche` `#specialization` `#career`  
+> **Philosophy:** คนที่เก่งทุกอย่างแบบกว้างๆ สู้คนที่ลึกเป็นพิเศษในจุดใดจุดหนึ่งไม่ได้ | **Status:** ⏳ Upcoming
 
 ---
 

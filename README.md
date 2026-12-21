@@ -9,7 +9,7 @@
 
 This repository is my public learning journal and offensive security knowledge base — every phase, every script, and every writeup documents the path from zero to professional offensive security engineer.
 
-> **Quick Navigation:** [📊 Master Dashboard](dashboard/index.md) · [📋 Phase Tracker](dashboard/phase-tracker.md) · [🐞 Bug Bounty Log](dashboard/bug-bounty-log.md) · [📝 Templates](templates/)
+> **Quick Navigation:** [📊 Master Dashboard](dashboard/index.md) · [📋 Phase Tracker](dashboard/phase-tracker.md) · [🐞 Bug Bounty Log](dashboard/bug-bounty-log.md) · [📘 Docs Style Guide](templates/DOCS-STYLE-GUIDE.md) · [📝 Templates](templates/)
 
 **Core competencies being built across this journey:**  
 Linux Internals · Networking (TCP/IP, Packet Analysis) · Web Exploitation · Scripting & Automation  

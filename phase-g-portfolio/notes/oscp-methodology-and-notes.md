@@ -1,7 +1,9 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # 🏆 OSCP Exam Methodology & Playbook (PEN-200)
 
-> **Phase:** [phase-g-portfolio](../) | **Tags:** `#oscp` `#pen200` `#offsec` `#methodology`  
-> **Goal:** 70+ Points in 24 Hours
+> **Phase:** [Phase G — Professionalization & Portfolio](../) | **Tags:** `#oscp` `#pen200` `#offsec` `#methodology`  
+> **Goal:** 70+ Points in 24 Hours | **Status:** ⏳ Upcoming
 
 ---
 

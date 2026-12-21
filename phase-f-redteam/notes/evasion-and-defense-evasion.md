@@ -1,7 +1,9 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # 🥷 Defense Evasion & Anti-Virus / EDR Bypass
 
-> **Phase:** [phase-f-redteam](../) | **Tags:** `#evasion` `#amsi` `#edr` `#lolbas` `#obfuscation`  
-> **Philosophy:** Operate silently — stealth is survivability
+> **Phase:** [Phase F — Red Teaming & Active Directory](../) | **Tags:** `#evasion` `#amsi` `#edr` `#lolbas` `#obfuscation`  
+> **Philosophy:** Operate silently — stealth is survivability | **Status:** ⏳ Upcoming
 
 ---
 

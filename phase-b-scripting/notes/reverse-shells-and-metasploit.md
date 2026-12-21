@@ -1,7 +1,12 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # 🐚 Reverse Shells & Metasploit Exploitation Framework
 
-> **Phase:** `Phase B — Scripting & Recon` | **Tags:** `#shells` `#metasploit` `#payloads` `#meterpreter`  
+> **Phase:** [Phase B — Scripting & Recon](../) | **Tags:** `#shells` `#metasploit` `#payloads` `#meterpreter`  
 > **Status:** ⏳ Upcoming | **Focus:** Netcat Shells, Shell Stabilization, Metasploit Exploitation & Meterpreter
+
+> [!NOTE]
+> **Standard:** โน้ตนี้ยังอยู่ในเกณฑ์ไฟล์เดียว (`<= ~350 บรรทัด`) — เมื่อเนื้อหาโตเกิน `350 บรรทัด` ให้แยกเป็น Hub-and-Spoke (`<topic>/01-...md`) ตาม [`DOCS-STYLE-GUIDE.md`](../../templates/DOCS-STYLE-GUIDE.md)
 
 ---
 

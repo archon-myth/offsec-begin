@@ -1,7 +1,9 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # 🔍 Regular Expressions (Regex) for Pentesting
 
-> **Phase:** [phase-b-scripting](../) | **Tags:** `#regex` `#parsing` `#recon` `#grep`  
-> **Objective:** ดึงข้อมูลสำคัญ (IP, Domain, API Keys, Passwords, Hashes) จาก Output ขนาดใหญ่
+> **Phase:** [Phase B — Scripting & Recon](../) | **Tags:** `#regex` `#parsing` `#recon` `#grep`  
+> **Objective:** ดึงข้อมูลสำคัญ (IP, Domain, API Keys, Passwords, Hashes) จาก Output ขนาดใหญ่ | **Status:** ⏳ Upcoming
 
 ---
 

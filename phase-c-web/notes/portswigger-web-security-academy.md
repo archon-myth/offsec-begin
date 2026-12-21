@@ -1,7 +1,9 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # 🎓 PortSwigger Web Security Academy Notes
 
-> **Phase:** [phase-c-web](../) | **Tags:** `#portswigger` `#burpsuite` `#weblabs`  
-> **Platform:** [PortSwigger Academy](https://portswigger.net/web-security)
+> **Phase:** [Phase C — Web Pentesting](../) | **Tags:** `#portswigger` `#burpsuite` `#weblabs`  
+> **Platform:** [PortSwigger Academy](https://portswigger.net/web-security) | **Status:** ⏳ Upcoming
 
 ---
 

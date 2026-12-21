@@ -1,7 +1,9 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # ⚔️ PNPT Methodology & Practical Network Pentesting
 
-> **Phase:** [phase-h-internship](../) | **Tags:** `#pnpt` `#tcm` `#pentest` `#osint` `#realworld`  
-> **Format:** 5-Day Practical Assessment + Report + 15-Min Live Debrief
+> **Phase:** [Phase H — Internship Niche Sprint](../) | **Tags:** `#pnpt` `#tcm` `#pentest` `#osint` `#realworld`  
+> **Format:** 5-Day Practical Assessment + Report + 15-Min Live Debrief | **Status:** ⏳ Upcoming
 
 ---
 

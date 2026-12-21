@@ -1,7 +1,12 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # ⚡ Hardware Hacking & BadUSB Keystroke Injection
 
-> **Phase:** `Phase B — Scripting & Recon` | **Tags:** `#hardware` `#badusb` `#physical-security` `#duckyscript`  
+> **Phase:** [Phase B — Scripting & Recon](../) | **Tags:** `#hardware` `#badusb` `#physical-security` `#duckyscript`  
 > **Status:** ⏳ Upcoming | **Focus:** Keystroke Injection, Hak5 Hardware & Hot-plug Defense
+
+> [!NOTE]
+> **Standard:** โน้ตนี้ยังอยู่ในเกณฑ์ไฟล์เดียว (`<= ~350 บรรทัด`) — เมื่อเนื้อหาโตเกิน `350 บรรทัด` ให้แยกเป็น Hub-and-Spoke (`<topic>/01-...md`) ตาม [`DOCS-STYLE-GUIDE.md`](../../templates/DOCS-STYLE-GUIDE.md)
 
 ---
 

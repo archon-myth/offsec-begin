@@ -1,7 +1,9 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # 👔 Technical Interview Readiness & Scenario Defense
 
-> **Phase:** `Phase H — Internship Niche` | **Tags:** `#interview` `#career` `#scenarios`  
-> **Goal:** มั่นใจ 100% ในทุกคำถามสัมภาษณ์ทางเทคนิคของบริษัท Security ชั้นนำ
+> **Phase:** [Phase H — Internship Niche Sprint](../) | **Tags:** `#interview` `#career` `#scenarios`  
+> **Goal:** มั่นใจ 100% ในทุกคำถามสัมภาษณ์ทางเทคนิคของบริษัท Security ชั้นนำ | **Status:** ⏳ Upcoming
 
 ---
 

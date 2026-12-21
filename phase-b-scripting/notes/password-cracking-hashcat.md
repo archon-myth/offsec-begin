@@ -1,7 +1,12 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # 🔓 Password Cracking & GPU Acceleration Mastery (Hashcat)
 
-> **Phase:** `Phase B — Scripting & Recon` | **Tags:** `#hashcat` `#passwords` `#cracking` `#gpu` `#wifi`  
+> **Phase:** [Phase B — Scripting & Recon](../) | **Tags:** `#hashcat` `#passwords` `#cracking` `#gpu` `#wifi`  
 > **Status:** ⏳ Upcoming | **Focus:** Hash Identification, Attack Modes, Rule-based Cracking & WPA2/3 PMKID Mode 22000
+
+> [!NOTE]
+> **Standard:** โน้ตนี้ยังอยู่ในเกณฑ์ไฟล์เดียว (`<= ~350 บรรทัด`) — เมื่อเนื้อหาโตเกิน `350 บรรทัด` ให้แยกเป็น Hub-and-Spoke (`<topic>/01-...md`) ตาม [`DOCS-STYLE-GUIDE.md`](../../templates/DOCS-STYLE-GUIDE.md)
 
 ---
 

@@ -1,7 +1,9 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase Folder](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # ☁️ AWS Offensive Security & Exploitation
 
-> **Phase:** [phase-e-cloud](../) | **Tags:** `#cloud` `#aws` `#iam` `#s3` `#pacu`  
-> **Target:** CloudGoat Labs & AWS Misconfigurations
+> **Phase:** [Phase E — Cloud Offensive Security](../) | **Tags:** `#cloud` `#aws` `#iam` `#s3` `#pacu`  
+> **Target:** CloudGoat Labs & AWS Misconfigurations | **Status:** ⏳ Upcoming
 
 ---
 
