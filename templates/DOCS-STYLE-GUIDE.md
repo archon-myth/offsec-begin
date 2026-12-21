@@ -1,3 +1,5 @@
+[← Dashboard](../dashboard/index.md) | [📝 Templates Index](README.md)
+
 # 📘 GitHub Documentation Style Guide (`offsec-begin`)
 
 > **Applies to:** All study notes in `phase-a-foundations/` through `phase-h-internship/`  
@@ -17,14 +19,16 @@ Long monolithic notes (500–1,000+ lines) with deeply nested bullets are hard t
 ### 1. Hub-and-Spoke Architecture (Threshold: `~350 lines`)
 - Keep single-file notes **under `~350 lines`**.
 - Once a topic exceeds `~350 lines` or contains multiple substantial modules, convert it to **Hub-and-Spoke**:
-  ```text
-  phase-x-name/notes/
-  ├── <topic>.md                  ← Hub (Overview + Module Table + Quick Reference)
-  └── <topic>/
-      ├── 01-<module-slug>.md     ← Spoke (1 module ≈ 100–300 lines)
-      ├── 02-<module-slug>.md
-      └── 03-<module-slug>.md
-  ```
+
+```text
+phase-x-name/notes/
+├── <topic>.md                  ← Hub (Overview + Module Table + Quick Reference)
+└── <topic>/
+    ├── 01-<module-slug>.md     ← Spoke (1 module ≈ 100–300 lines)
+    ├── 02-<module-slug>.md
+    └── 03-<module-slug>.md
+```
+
 - **Keep the original `notes/<topic>.md` path intact** as the Hub so external links (`dashboard/`, `scripts/`, roadmaps) never break.
 
 ### 2. Bullet Depth Cap (Maximum 2 Levels)
@@ -73,6 +77,12 @@ Use GitHub's 4 standard alert types to break visual monotony:
 - Never include creator names, video IDs, YouTube URLs, or the Thai word `"คลิป"` (when referring to videos; technical terms like `"คลิปบอร์ด"` for clipboard are allowed).
 - Never commit lab credentials, real target IPs outside authorized lab ranges (`10.x.x.x`, `192.168.x.x`, `172.16.x.x`, `127.0.0.1`, RFC 5737 `203.0.113.x`), or private tokens.
 
+### 8. Public Portfolio & Repo Hygiene
+- Keep **`.gitattributes`** enforcing LF line endings (`eol=lf`) for `.sh`, `.md`, `.py`, `.yml`, `.yaml`, and `.json`.
+- Never commit local editor/vault folders (`.obsidian/`, workspace caches). Keep them in `.gitignore`.
+- Never leave local Windows drive paths (`A:\...`) or private internal vault paths (`drop/templates/...`, internal codenames) in public docs or templates.
+- Keep a `README.md` index in every shared resource folder (`templates/`, `scripts/`).
+
 ---
 
 ## ✅ Quick Pre-Push Checklist
@@ -83,4 +93,5 @@ Use GitHub's 4 standard alert types to break visual monotony:
 - [ ] Every code fence has a language tag
 - [ ] Only GFM alerts (`NOTE`, `TIP`, `WARNING`, `CAUTION`)
 - [ ] Zero `[[wikilinks]]`, zero broken relative links, zero broken `#anchors`
+- [ ] Zero mojibake, zero tracked `.obsidian/` files, zero local/private paths
 - [ ] OPSEC check passed (no creator names, video IDs, or YouTube URLs)

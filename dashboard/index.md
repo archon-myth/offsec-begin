@@ -1,3 +1,5 @@
+[🏠 Repo Home](../README.md) | [📋 Phase Tracker](phase-tracker.md) | [📝 Templates](../templates/README.md) | [📘 Style Guide](../templates/DOCS-STYLE-GUIDE.md)
+
 # ⚔️ offsec-begin — Master Dashboard
 
 ---
@@ -28,7 +30,7 @@
 | **Bug Bounty Log** | [bug-bounty-log.md](bug-bounty-log.md) — บันทึกผลการล่าช่องโหว่และ Bug Bounty |
 | **Docs Style Guide** | [DOCS-STYLE-GUIDE.md](../templates/DOCS-STYLE-GUIDE.md) — มาตรฐานเขียนโน้ต GitHub (Hub-and-Spoke, Alerts, Tables) |
 | **Study Note Template** | [template-study-note.md](../templates/template-study-note.md) — แม่แบบ Hub & Module Spoke สำหรับ Phase A–H |
-| **All Templates** | [templates/](../templates/) — แม่แบบรายงานและบันทึกแล็บมาตรฐาน (Standard Security Reporting) |
+| **All Templates** | [templates/README.md](../templates/README.md) — ดัชนีแม่แบบรายงานและบันทึกแล็บทั้งหมด |
 
 ---
 

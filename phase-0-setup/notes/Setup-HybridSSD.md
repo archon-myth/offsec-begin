@@ -1,3 +1,5 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase 0](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 ## 🏗️ โครงสร้าง Partition (The Architecture)
 จัดสรรพื้นที่ขนาดรวม 2 TB ของ External SSD ออกเป็น 3 ส่วนหลักตามวัตถุประสงค์การใช้งาน:
 
@@ -41,13 +43,15 @@
    - คลิกขวาที่แถบพาร์ทิชันใหญ่ของ External SSD (ชื่อ `Ventoy`) > เลือก **Shrink Volume...**
    - ในช่อง **Enter the amount of space to shrink in MB** ให้พิมพ์: **`409600`** *(คิดเป็น 400 GB)*
    - กด **Shrink**
-3. **Create `VM_LABS` (สร้างห้องสำหรับเครื่องจำลอง):**
-   - จะเกิดพื้นที่ว่างสีดำ (Unallocated) ขนาด 400GB ให้คลิกขวา > **New Simple Volume...**
-   - กด **Next** จนถึงหน้าตั้งค่า Format:
-     - **File system:** **`NTFS`**
-     - **Volume label:** **`VM_LABS`**
-   - กด **Next** และ **Finish**
-4. **Rename Main Drive (เปลี่ยนชื่อไดรฟ์หลัก):**
+
+#### 3. Create `VM_LABS` (สร้างห้องสำหรับเครื่องจำลอง)
+- จะเกิดพื้นที่ว่างสีดำ (Unallocated) ขนาด 400GB ให้คลิกขวา > **New Simple Volume...**
+- กด **Next** จนถึงหน้าตั้งค่า Format:
+  - **File system:** **`NTFS`**
+  - **Volume label:** **`VM_LABS`**
+- กด **Next** และ **Finish**
+
+#### 4. Rename Main Drive (เปลี่ยนชื่อไดรฟ์หลัก)
    - กลับมาที่พาร์ทิชันใหญ่ส่วนแรก (~1.4TB) คลิกขวา > **Properties**
    - เปลี่ยนชื่อ **Label** เป็น **`SHARED_DATA`** *(Format จะเป็น ExFAT ตามที่ Ventoy สร้างไว้)*
 ---
@@ -56,21 +60,23 @@
    - **Boot:** คัดลอกไฟล์ ISO ของ Kali Linux ไปไว้ในไดรฟ์ `SHARED_DATA` จากนั้นเสียบ SSD ไว้ แล้วสั่ง Restart คอมพิวเตอร์ ทันทีที่หน้าจอดับแล้วเริ่มติดใหม่ ให้กดปุ่ม Boot Menu รัวๆ (เช่น `F12` สำหรับ Dell/Lenovo, `F9` สำหรับ HP, `F11` สำหรับ MSI หรือ `ESC`/`F2` สำหรับ ASUS)
    - **Select Ventoy:** ในรายการ Boot Menu ให้เลือกชื่อ **Seagate One Touch SSD** (หากมีตัวเลือกคำว่า UEFI นำหน้า ให้เลือกตัวนั้น)
    - **Start Installer:** เมื่อหน้าจอ Ventoy สีฟ้าขึ้นมา ให้เลื่อนไปที่ไฟล์ Kali ISO แล้วกด Enter จากนั้นเลือกเมนู **Graphical Install**
-2. **การตั้งค่าพื้นฐาน (Configuration)**
-   - **Language & Location:** เลือก **English** สำหรับภาษาหลัก และ **Thailand** สำหรับตำแหน่งที่ตั้ง (Keyboard เลือก **American English**)
-   - **Hostname:** กำหนดชื่อเครื่อง เช่น `archon` (ชื่อนี้จะแสดงใน Terminal ของคุณ)
-   - **User & Password:**
-     - **Full name:** ใส่ชื่อของคุณ
-     - **Username:** ตั้งชื่อที่ใช้ Login (แนะนำให้ใช้ตัวพิมพ์เล็กทั้งหมด)
-     - **Password:** ⚠️ **สำคัญมาก** กำหนดรหัสผ่านที่จำได้แม่นยำ เพราะต้องใช้สิทธิ์ `sudo` และการติดตั้งเครื่องมือ Security Tools ทุกครั้ง
-3. **การจัดการพาร์ทิชัน (Partition Disks) - จุดอันตราย!**
-   ขั้นตอนนี้คือการสั่งให้ Kali ติดตั้งลงในพื้นที่ว่าง 200GB Unallocated ที่เตรียมไว้:
-   - **เลือกโหมด:** เลือก **`Guided - use the largest continuous free space`**
-     - *เหตุผล:* ระบบจะข้ามพาร์ทิชัน Windows และ `SHARED_DATA` ของคุณไป แล้ววิ่งไปเลือกพื้นที่ว่าง 200GB (สีดำ) ท้ายดิสก์ให้อัตโนมัติ
-   - **Scheme:** เลือก **`All files in one partition (recommended for new users)`** เพื่อความสะดวกในการจัดการระบบไฟล์
-   - **หน้าสรุป:** ระบบจะแสดงพาร์ทิชันใหม่ที่สร้างขึ้นมา (โดยปกติเป็น `ext4` และ `Swap`)
-     - ให้เลือก **`Finish partitioning and write changes to disk`**
-     - เมื่อระบบถามยืนยัน *"Write the changes to disks?"* ให้ตอบ **`Yes`** (หากตอบ No ระบบจะไม่เริ่มลงจริง)
+
+#### 2. การตั้งค่าพื้นฐาน (Configuration)
+- **Language & Location:** เลือก **English** สำหรับภาษาหลัก และ **Thailand** สำหรับตำแหน่งที่ตั้ง (Keyboard เลือก **American English**)
+- **Hostname:** กำหนดชื่อเครื่อง เช่น `archon` (ชื่อนี้จะแสดงใน Terminal ของคุณ)
+- **User & Password:**
+  - **Full name:** ใส่ชื่อของคุณ
+  - **Username:** ตั้งชื่อที่ใช้ Login (แนะนำให้ใช้ตัวพิมพ์เล็กทั้งหมด)
+  - **Password:** ⚠️ **สำคัญมาก** กำหนดรหัสผ่านที่จำได้แม่นยำ เพราะต้องใช้สิทธิ์ `sudo` และการติดตั้งเครื่องมือ Security Tools ทุกครั้ง
+
+#### 3. การจัดการพาร์ทิชัน (Partition Disks) - จุดอันตราย!
+ขั้นตอนนี้คือการสั่งให้ Kali ติดตั้งลงในพื้นที่ว่าง 200GB Unallocated ที่เตรียมไว้:
+- **เลือกโหมด:** เลือก **`Guided - use the largest continuous free space`**
+  - *เหตุผล:* ระบบจะข้ามพาร์ทิชัน Windows และ `SHARED_DATA` ของคุณไป แล้ววิ่งไปเลือกพื้นที่ว่าง 200GB (สีดำ) ท้ายดิสก์ให้อัตโนมัติ
+- **Scheme:** เลือก **`All files in one partition (recommended for new users)`** เพื่อความสะดวกในการจัดการระบบไฟล์
+- **หน้าสรุป:** ระบบจะแสดงพาร์ทิชันใหม่ที่สร้างขึ้นมา (โดยปกติเป็น `ext4` และ `Swap`)
+  - ให้เลือก **`Finish partitioning and write changes to disk`**
+  - เมื่อระบบถามยืนยัน *"Write the changes to disks?"* ให้ตอบ **`Yes`** (หากตอบ No ระบบจะไม่เริ่มลงจริง)
 4. **การเลือกซอฟต์แวร์ (Software Selection)**
    - มีรายการเครื่องมือให้เลือก ให้คงค่าเริ่มต้นไว้ (ติ๊กถูกที่ **Xfce** และ **default -- recommended tools**)
    - *เหตุผล:* **Xfce** คือ Desktop Environment ที่เสถียร เบา และประหยัดทรัพยากรที่สุดสำหรับการทำงานสาย Offensive Security

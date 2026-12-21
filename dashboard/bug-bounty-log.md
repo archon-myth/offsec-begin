@@ -1,3 +1,5 @@
+[← Master Dashboard](index.md) | [📋 Phase Tracker](phase-tracker.md)
+
 # Bug Bounty Log
 
 Active from Phase C (Month 6) → ongoing through Phase H.

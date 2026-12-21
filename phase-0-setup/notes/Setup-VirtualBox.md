@@ -1,6 +1,8 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase 0](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # Lab Environment Setup: Kali Linux & Windows 11 (VirtualBox)
 
-> **Repository:** `A:\offsec-begin` | **Vault:** Obsidian  
+> **Repository:** [offsec-begin](../../README.md) | **Phase:** [Phase 0 — Setup & Mindset](../)  
 > **Environment:** Host Windows 11 | **Hypervisor:** Oracle VM VirtualBox 7.x  
 > **Lab Storage:** High-Performance NVMe SSD | **Engine & Tools:** Dedicated Security Storage
 
@@ -31,9 +33,7 @@
    - **System $\rightarrow$ Processor:** CPU **2 Cores** | ติ๊ก ✅ **Enable PAE/NX**
    - **Display $\rightarrow$ Screen:** Video Memory **128 MB** | Graphics Controller: `VMSVGA`
    - **Storage:** Hard Disk ขนาด **80 GB** (VDI, Dynamically allocated บนไดรฟ์ `E:\`)
-   - **General $\rightarrow$ Advanced:**
-     - Shared Clipboard: **Bidirectional**
-     - Drag'n'Drop: **Bidirectional**
+   - **General $\rightarrow$ Advanced:** Shared Clipboard **Bidirectional** | Drag'n'Drop **Bidirectional**
 
 ---
 
@@ -91,11 +91,13 @@ sudo apt install -y virtualbox-guest-x11 keepassxc
 
 **ก. ตรวจสอบการตั้งค่าบน Host (Windows):**
 - ขณะ VM ปิดอยู่ หรือรันอยู่ ให้สั่งผ่าน PowerShell / CMD:
-  ```powershell
-  # รันคำสั่งนี้บน Windows Host:
-  & "C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" controlvm "Kali_Linux" clipboard mode bidirectional
-  & "C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" controlvm "Kali_Linux" draganddrop bidirectional
-  ```
+
+```powershell
+# รันคำสั่งนี้บน Windows Host:
+& "C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" controlvm "Kali_Linux" clipboard mode bidirectional
+& "C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" controlvm "Kali_Linux" draganddrop bidirectional
+```
+
 
 **ข. สั่งรัน Daemon ภายใน Kali Linux:**
 ```bash
@@ -147,15 +149,19 @@ source ~/.zshrc
    - Folder Name: `D_DRIVE` (หรือตั้ง Auto-mount)
    - Access: Read/Write
 2. เพิ่มสิทธิ์ User ใน Kali:
-   ```bash
-   sudo adduser $USER vboxsf
-   ```
+
+```bash
+sudo adduser $USER vboxsf
+```
+
 3. สั่งรันสคริปต์เชื่อมต่อ Archon Engine:
-   ```bash
-   cd /mnt/*/Engine
-   bash archon_launch.sh
-   source ~/.zshrc
-   ```
+
+```bash
+cd /mnt/*/Engine
+bash archon_launch.sh
+source ~/.zshrc
+```
+
 
 **Shortcuts ที่ใช้งานได้หลังรันสคริปต์:**
 - `engine` $\rightarrow$ สลับไปยังโฟลเดอร์ `/mnt/.../Engine`
@@ -172,13 +178,17 @@ source ~/.zshrc
 1. ตั้งค่า Port Forwarding ใน VirtualBox (Settings $\rightarrow$ Network $\rightarrow$ Advanced $\rightarrow$ Port Forwarding):
    - Name: `SSH` | Protocol: `TCP` | Host IP: `127.0.0.1` | Host Port: `2222` | Guest Port: `22`
 2. เปิด Service ใน Kali:
-   ```bash
-   sudo systemctl enable --now ssh
-   ```
+
+```bash
+sudo systemctl enable --now ssh
+```
+
 3. เชื่อมต่อจาก Windows PowerShell:
-   ```powershell
-   ssh -p 2222 <username>@127.0.0.1
-   ```
+
+```powershell
+ssh -p 2222 <username>@127.0.0.1
+```
+
 
 ---
 

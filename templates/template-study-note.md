@@ -1,3 +1,5 @@
+[← Dashboard](../dashboard/index.md) | [📝 Templates Index](README.md)
+
 # 📝 Study Note Templates (Hub-and-Spoke Standard)
 
 > **Standard:** Follows [`DOCS-STYLE-GUIDE.md`](DOCS-STYLE-GUIDE.md)  

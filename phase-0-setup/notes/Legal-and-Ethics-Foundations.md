@@ -1,3 +1,5 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase 0](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # ⚖️ Legal & Mindset Foundations — กฎหมายไซเบอร์และจริยธรรม Offensive Security
 
 > **Phase:** `Phase 0 — Setup & Mindset` | **Tags:** `#legal` `#ethics` `#cyber-law` `#pdpa` `#roe`  

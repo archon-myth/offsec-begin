@@ -37,7 +37,7 @@ Binary Exploitation · Cloud Security · Active Directory & Red Teaming · Threa
 
 ## Repository Structure
 
-```
+```text
 offsec-begin/
 ├── dashboard/              ← progress tracking, phase tracker, bug bounty log
 ├── phase-0-setup/          ← VM lab baseline, hardware setup, storage layout
@@ -51,7 +51,7 @@ offsec-begin/
 ├── phase-h-internship/
 ├── certs/                  ← ejpt/ pnpt/ crto/ oscp/
 ├── resources/              ← reference guides, cheatsheets & tooling assets
-└── templates/              ← standardized writeup & reporting templates (S.P.E.A.R. doctrine)
+└── templates/              ← standardized study notes, writeups & reporting templates
 ```
 
 ---

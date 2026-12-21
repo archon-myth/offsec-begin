@@ -1,3 +1,5 @@
+[← Dashboard](../../dashboard/index.md) | [📋 Phase Tracker](../../dashboard/phase-tracker.md) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # 🥇 OSCP (OffSec Certified Professional) Study Guide
 
 > **Target Window:** `Month 22–24` | **Prerequisites:** Phase 0 – Phase H  
@@ -21,7 +23,7 @@
 
 ## 🛠️ The OSCP Golden Attack Cycle
 
-```
+```text
 [1. Deep Recon] ──────► [2. Initial Access] ──────► [3. Local Enum] ──────► [4. PrivEsc to Root]
 nmap -p- -sV           Identify Web/Service Vuln   linpeas.sh / winpeas      SUID, Sudo -l, CVE
 gobuster / feroxbuster Exploit via PoC / Custom    Internal listening ports   Token Impersonation

@@ -44,7 +44,7 @@
 - [x] **External SSD Storage configured:** D:\\Engine, D:\\Security, E:\\Active_Labs
 - [x] **Bidirectional Clipboard & Drag-and-Drop:** ทดสอบและใช้งานได้ 100%
 - [x] **Setup Documentation:** [Setup-VirtualBox](../phase-0-setup/notes/Setup-VirtualBox.md) และ [Setup-HybridSSD](../phase-0-setup/notes/Setup-HybridSSD.md)
-- [x] **Git Repository & Vault initialized:** A:\\offsec-begin active and synced with GitHub
+- [x] **Git Repository initialized:** `offsec-begin` active and synced with GitHub
 
 ### 📚 Learning Milestones (🔄 3/4):
 - [x] **Core Foundations Study:** ศึกษาและบันทึกครบ 4 เล่มแล้ว ([linux-fundamentals](../phase-a-foundations/notes/linux-fundamentals.md), [bash-scripting-mastery](../phase-a-foundations/notes/bash-scripting-mastery.md), [linux-internals-and-security](../phase-a-foundations/notes/linux-internals-and-security.md), [networking-packet-mechanics](../phase-a-foundations/notes/networking-packet-mechanics.md))

@@ -1,8 +1,7 @@
-
 ---
 title: Red-Team / Adversary-Emulation Engagement Report Template (Annotated + Tailorable)
 type: reusable red-team engagement-report template
-author: S.P.E.A.R.
+author: archon-myth
 date: 2026-07-05
 purpose: >
   Adversary-emulation / red-team engagement report — organized around the ATT&CK kill-chain and the
@@ -11,13 +10,13 @@ purpose: >
   deliverable. Distinct from the pentest report (breadth of vulns) — this narrates ONE end-to-end attack
   path against a defended target, mapped to MITRE ATT&CK, with the blue-team detection story alongside.
 companion: >
-  drop/templates/template-pentest-report.md (breadth-of-findings sibling — use that for vuln-coverage work) ·
-  drop/templates/template-vuln-finding.md (atomic finding card, reused for the specific exploited weaknesses) ·
-  drop/templates/template-recon-checklist.md (the recon phase this consumes) ·
-  drop/templates/template-requirements-offsec.md (PRISM — the RoE/scope + threat model this report consumes)
+  template-pentest-report.md (breadth-of-findings sibling — use that for vuln-coverage work) ·
+  template-vuln-finding.md (atomic finding card, reused for the specific exploited weaknesses) ·
+  template-recon-checklist.md (the recon phase this consumes) ·
+  external RoE / scope documentation (RoE/RTM — the RoE/scope + threat model this report consumes)
 scope_note: >
   This is the EXECUTION / REPORTING side of an authorized adversary-emulation engagement. It does NOT define
-  scope, objective, or authorization — that is PRISM's RoE/SOW template. A signed RoE with an explicit
+  scope, objective, or authorization — that is RoE/RTM's RoE/SOW template. A signed RoE with an explicit
   objective and ROE constraints (permitted TTPs, no-go actions, deconfliction contacts) is a hard
   precondition assumed already in place. This report presents results; it never grants permission.
 variants: LITE (single objective / short assumed-breach) · FULL (multi-phase full-scope emulation)
@@ -26,6 +25,8 @@ usage: >
   finding cards for the specific weaknesses exploited. Standardized template; filled
   instances land in the offsec-begin repo. Authorized engagements only.
 ---
+
+[← Dashboard](../dashboard/index.md) | [📝 Templates Index](README.md) | [📘 Style Guide](DOCS-STYLE-GUIDE.md)
 
 # Red-Team / Adversary-Emulation Engagement Report — Annotated & Tailorable
 
@@ -39,7 +40,7 @@ usage: >
 > catch it. If the blue-team detection column is empty, the engagement is half-done.
 >
 > **Authorization boundary.** Everything here was performed under a signed RoE with an explicit objective and
-> permitted-TTP constraints (see `drop/templates/template-requirements-offsec.md`). This report *presents*
+> permitted-TTP constraints (see your RoE / scope document). This report *presents*
 > the emulation; it is not the authorization and never substitutes for it. No action outside the agreed ROE
 > is reported as performed.
 
@@ -112,7 +113,7 @@ usage: >
 
 | Field | Value |
 |---|---|
-| Authorization ref (RoE/SOW) | `[link to PRISM RoE artifact — do not reproduce]` |
+| Authorization ref (RoE/SOW) | `[link to signed RoE document — do not reproduce]` |
 | Authorizing party | `[name / title]` |
 | Objective (crown jewel) | `[the defined goal]` |
 | Start position | `[external / assumed-breach host / phishing-only]` |
@@ -121,8 +122,8 @@ usage: >
 | Deconfliction / blue-aware? | `[double-blind / SOC-aware purple / contacts]` |
 | Assessment window | `[dates / timezone]` |
 
-> **Boundary note:** the RoE, objective definition, and threat model are **PRISM's** artifacts
-> (`drop/templates/template-requirements-offsec.md`). This report consumes them; it does not re-specify them.
+> **Boundary note:** the RoE, objective definition, and threat model are external RoE/scope artifacts
+> (your RoE / scope document). This report consumes them; it does not re-specify them.
 
 ### 3. Adversary Profile & Emulation Plan
 
@@ -204,8 +205,8 @@ usage: >
 > **WHY:** The narrative shows the path; this section captures the specific fixable weaknesses that made each
 > step possible, as atomic, trackable cards. This is the overlap with the pentest report — reuse the same
 > finding-card format so weaknesses are triaged and retested consistently.
-> **HOW:** One **finding card per exploited weakness**, using `drop/templates/template-vuln-finding.md`.
-> Keep IDs consistent with PRISM's findings RTM. Summary table first, then the cards.
+> **HOW:** One **finding card per exploited weakness**, using [template-vuln-finding.md](template-vuln-finding.md).
+> Keep IDs consistent with the findings tracking matrix (RTM). Summary table first, then the cards.
 > **EXAMPLE summary row:** `F-01 | Unconstrained delegation on SRV-DC01 | High | T1558 | Open`.
 
 | ID | Weakness | Severity | ATT&CK | Status |
@@ -305,13 +306,13 @@ usage: >
 | Impact | TA0040 | T1486 Data encrypted · T1485 Data destruction |
 
 > **Boundary note.** This report documents an *authorized* adversary emulation. It consumes scope + objective
-> from PRISM (`template-requirements-offsec.md`), recon from `template-recon-checklist.md`, and reuses
-> `template-vuln-finding.md` cards for exploited weaknesses. Where the work is breadth-of-vulnerability rather
-> than a single objective path, use `template-pentest-report.md` instead.
+> from your RoE/scope doc (your RoE / scope document), recon from [template-recon-checklist.md](template-recon-checklist.md), and reuses
+> [template-vuln-finding.md](template-vuln-finding.md) cards for exploited weaknesses. Where the work is breadth-of-vulnerability rather
+> than a single objective path, use [template-pentest-report.md](template-pentest-report.md) instead.
 
 ---
 
-*Template author: S.P.E.A.R. — adversary-emulation reporting.
-Consumes scope + objective from PRISM (`template-requirements-offsec.md`); recon from
-`template-recon-checklist.md`; reuses finding cards from `template-vuln-finding.md`.
-Master lives in Vault `drop/templates/`; filled instances land in the `offsec-begin` repo.*
+*Template standard: offsec-begin — adversary-emulation reporting.
+Consumes scope + objective from your RoE/scope doc (your RoE / scope document); recon from
+[template-recon-checklist.md](template-recon-checklist.md); reuses finding cards from [template-vuln-finding.md](template-vuln-finding.md).
+Master lives in `templates/`; save completed files in the relevant phase `writeups/` or `reports/` folder.*

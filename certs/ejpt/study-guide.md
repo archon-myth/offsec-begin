@@ -1,3 +1,5 @@
+[← Dashboard](../../dashboard/index.md) | [📋 Phase Tracker](../../dashboard/phase-tracker.md) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # 🥉 eJPT (eLearnSecurity Junior Penetration Tester) Study Guide
 
 > **Target Window:** `Month 8–10` | **Prerequisites:** Phase 0 – Phase D  

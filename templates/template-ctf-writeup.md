@@ -1,8 +1,7 @@
-
 ---
 title: CTF Challenge Writeup Template (per-challenge, category-tagged — Annotated + Tailorable)
 type: reusable CTF-challenge writeup template
-author: S.P.E.A.R.
+author: archon-myth
 date: 2026-07-05
 purpose: >
   Teaching-first writeup template for a SINGLE CTF challenge — web / pwn / crypto / rev / forensics / misc.
@@ -10,15 +9,17 @@ purpose: >
   Doubles as a learning artifact and a recall feed — the point is not the flag, it is the technique the flag
   taught and the failed paths you walked to reach it.
 companion: >
-  drop/templates/template-lab-writeup.md (the multi-stage full-box analogue — foothold → privesc → root).
+  template-lab-writeup.md (the multi-stage full-box analogue — foothold → privesc → root).
   Use lab-writeup for a THM/HTB machine; use THIS for a discrete CTF challenge scored by points.
 variants: single — one challenge per file; batch an event by filing one writeup per solved challenge
 usage: >
   Copy this file → delete the annotation call-outs → fill the fields. Keep sections 4 (Approach & Attempts,
   including the FAILED paths), 5 (Flag), and 6 (Key Takeaway) in EVERY writeup — the failed paths are the
-  learning, not noise. File finished writeups in your A:\offsec-begin writeups tree, grouped by event/category.
+  learning, not noise. File finished writeups in your offsec-begin writeups tree, grouped by event/category.
   Authorized CTF targets only.
 ---
+
+[← Dashboard](../dashboard/index.md) | [📝 Templates Index](README.md) | [📘 Style Guide](DOCS-STYLE-GUIDE.md)
 
 # CTF Challenge Writeup — Annotated & Tailorable
 
@@ -103,7 +104,7 @@ usage: >
 > Pivot to ROP." / "JWT decoded → `alg:HS256`, but server accepts unsigned — test `alg:none`."
 
 **3.1 First look (command / method run):**
-```
+```text
 [category-appropriate recon command(s) — file, checksec, strings, request inspection, format ID, binwalk, …]
 ```
 
@@ -118,7 +119,7 @@ usage: >
 
 > **WHY:** THIS is the section that makes the writeup an asset instead of a scoreboard. The failed attempts are
 > the map of dead ends — recording them turns wasted time into a pattern you recognize instantly next time, and
-> directly addresses the Architect's core friction ("not knowing what I don't know") by naming each dead end.
+> directly addresses the operator's core friction ("not knowing what I don't know") by naming each dead end.
 > Most people delete their failures; that deletes the learning.
 > **HOW:** One row per attempt, in order, INCLUDING the ones that failed. For each: the hypothesis, what you
 > tried, the result, and what it told you. The winning attempt is just the last row — the failures above it are
@@ -148,7 +149,7 @@ usage: >
 
 - **Vulnerability / primitive:** `[the exploitable mechanism — the transferable part]`
 - **Working exploit (sanitized):**
-```
+```text
 [minimal script / step sequence that reproduces the solve — illustrative, load-bearing steps only]
 ```
 - **Flag captured:** `[flag{...}]`
@@ -234,14 +235,14 @@ usage: >
 | misc | read prompt literally · check encoding · scripting/logic · esolang / QR / audio | encoding chains · scripted brute · out-of-band puzzle |
 
 > **Boundary note.** This template documents *authorized CTF practice*. The same skills, applied to a scoped
-> paid engagement, graduate to the professional **pentest report** (`drop/templates/template-pentest-report.md`)
-> with each issue formalized as a **vuln-finding card** (`drop/templates/template-vuln-finding.md`). A multi-stage
-> practice box uses the **lab-writeup** (`drop/templates/template-lab-writeup.md`). A CTF challenge teaches a
+> paid engagement, graduate to the professional **pentest report** ([template-pentest-report.md](template-pentest-report.md))
+> with each issue formalized as a **vuln-finding card** ([template-vuln-finding.md](template-vuln-finding.md)). A multi-stage
+> practice box uses the **lab-writeup** ([template-lab-writeup.md](template-lab-writeup.md)). A CTF challenge teaches a
 > primitive; a report gets someone paid — same rigor, different reader.
 
 ---
 
-*Template author: S.P.E.A.R. — offensive-execution tradecraft.
-Companions: `drop/templates/template-lab-writeup.md` (full box), `drop/templates/template-pentest-report.md`
-(professional engagement). Feeds: the Architect's `A:\offsec-begin` writeups tree + spaced-repetition recall
-schedule. Master lives in Vault `drop/templates/`; filled instances land in the `offsec-begin` repo.*
+*Template standard: offsec-begin — offensive-execution tradecraft.
+Companions: [template-lab-writeup.md](template-lab-writeup.md) (full box), [template-pentest-report.md](template-pentest-report.md)
+(professional engagement). Feeds: your `offsec-begin` writeups tree + spaced-repetition recall
+schedule. Master lives in `templates/`; save completed files in the relevant phase `writeups/` or `reports/` folder.*

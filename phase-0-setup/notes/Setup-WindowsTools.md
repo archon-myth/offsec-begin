@@ -1,6 +1,8 @@
+[← Dashboard](../../dashboard/index.md) | [📂 Phase 0](../) | [📘 Style Guide](../../templates/DOCS-STYLE-GUIDE.md)
+
 # Host Setup Playbook: Windows 11 Tools, Package Managers & Dev Stack
 
-> **Repository:** `A:\offsec-begin` | **Vault:** Obsidian  
+> **Repository:** [offsec-begin](../../README.md) | **Phase:** [Phase 0 — Setup & Mindset](../)  
 > **Environment:** Host Windows 11 | **Package Managers:** Chocolatey (`choco`) + `winget`  
 > **Purpose:** คู่มือติดตั้งเครื่องมือพื้นฐาน, ภาษาโปรแกรมมิ่ง, เครื่องมือสาย Cyber Security, การตั้งค่า `PATH`, และวิธีแก้ปัญหาหลังติดตั้งบน Windows 11
 

@@ -1,8 +1,7 @@
-
 ---
 title: Recon & Enumeration Checklist Template (WSTG-informed — Annotated + Tailorable)
 type: reusable recon / enumeration methodology checklist
-author: S.P.E.A.R.
+author: archon-myth
 date: 2026-07-05
 purpose: >
   A repeatable, checkbox-driven enumeration methodology for the recon phase of any authorized engagement or
@@ -10,8 +9,8 @@ purpose: >
   point is coverage discipline — enumeration is 80% of the box, and the flags you miss are almost always in
   the service you did not enumerate. This is the pre-exploitation companion to the writeup templates.
 companion: >
-  drop/templates/template-lab-writeup.md (the writeup this feeds — recon findings here become §3 there).
-  drop/templates/template-ctf-writeup.md (discrete challenge). drop/templates/template-pentest-report.md
+  template-lab-writeup.md (the writeup this feeds — recon findings here become §3 there).
+  template-ctf-writeup.md (discrete challenge). template-pentest-report.md
   (professional engagement).
 variants: LITE (single-host CTF/box quick sweep) · FULL (multi-host / broad-scope engagement)
 usage: >
@@ -19,6 +18,8 @@ usage: >
   capture area as you go. Do NOT skip a phase because you found something early — the point is coverage, not
   first-blood. Feed the "Notes to next phase" block into your writeup's recon section. Authorized targets only.
 ---
+
+[← Dashboard](../dashboard/index.md) | [📝 Templates Index](README.md) | [📘 Style Guide](DOCS-STYLE-GUIDE.md)
 
 # Recon & Enumeration Checklist — Annotated & Tailorable
 
@@ -253,15 +254,14 @@ usage: >
 | Input Validation | WSTG-INPV | reflection points → injection/XSS/SSTI/SSRF candidates |
 
 > **Boundary note.** This checklist documents *authorized recon*. Findings here feed a **lab-writeup**
-> (`drop/templates/template-lab-writeup.md`) or **CTF writeup** (`drop/templates/template-ctf-writeup.md`) for
-> practice, or a **pentest report** (`drop/templates/template-pentest-report.md`) with **vuln-finding cards**
-> (`drop/templates/template-vuln-finding.md`) for a paid engagement. Recon maps the surface; the writeup records
+> ([template-lab-writeup.md](template-lab-writeup.md)) or **CTF writeup** ([template-ctf-writeup.md](template-ctf-writeup.md)) for
+> practice, or a **pentest report** ([template-pentest-report.md](template-pentest-report.md)) with **vuln-finding cards**
+> ([template-vuln-finding.md](template-vuln-finding.md)) for a paid engagement. Recon maps the surface; the writeup records
 > the exploitation of it — same discipline, next phase.
 
 ---
 
-*Template author: S.P.E.A.R. — offensive-execution tradecraft.
-Companions: `drop/templates/template-lab-writeup.md`, `drop/templates/template-ctf-writeup.md`,
-`drop/templates/template-pentest-report.md`. Feeds: the recon section of every writeup + the Architect's
-`A:\offsec-begin` methodology notes. Master lives in Vault `drop/templates/`; filled instances land in the
-`offsec-begin` repo.*
+*Template standard: offsec-begin — offensive-execution tradecraft.
+Companions: [template-lab-writeup.md](template-lab-writeup.md), [template-ctf-writeup.md](template-ctf-writeup.md),
+[template-pentest-report.md](template-pentest-report.md). Feeds: the recon section of every writeup + your
+`offsec-begin` methodology notes. Master lives in `templates/`; save completed files in the relevant phase `writeups/` or `reports/` folder.*
