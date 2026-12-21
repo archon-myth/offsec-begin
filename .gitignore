@@ -84,9 +84,6 @@ $RECYCLE.BIN/
 *.tmp
 tempCodeRunnerFile.py
 
-# ─── Obsidian — track theme/plugins/config; ignore session + cache ───────────
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
-.obsidian/cache
-.obsidian/plugins/recent-files-obsidian/data.json
+# ─── Obsidian — ignore entire local editor/vault config ──────────────────────
+.obsidian/
 .trash/
