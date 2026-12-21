@@ -7,10 +7,10 @@
 
 ## 📑 Core Modules Overview
 
-- [ ] [[#Module 01: Nmap Scanning Architecture|Module 01: Nmap Scanning Architecture & NSE Scripts]]
-- [ ] [[#Module 02: Open Source Intelligence & Google Dorking|Module 02: OSINT & Google Hacking Methodology]]
-- [ ] [[#Module 03: Web Pentesting Setup with Burp Suite|Module 03: Burp Suite Interception & HTTP Analysis]]
-- [ ] [[#Module 04: Online Password Brute-Forcing with Hydra|Module 04: Hydra Protocol Brute-forcing]]
+- [ ] [Module 01: Nmap Scanning Architecture & NSE Scripts](#module-01-nmap-scanning-architecture)
+- [ ] [Module 02: OSINT & Google Hacking Methodology](#module-02-open-source-intelligence--google-dorking)
+- [ ] [Module 03: Burp Suite Interception & HTTP Analysis](#module-03-web-pentesting-setup-with-burp-suite)
+- [ ] [Module 04: Hydra Protocol Brute-forcing](#module-04-online-password-brute-forcing-with-hydra)
 
 ---
 
@@ -62,7 +62,9 @@ site:target.com filetype:pdf "confidential" | "internal use only"
 
 ### 📝 Key Workflow
 1. ติดตั้ง **FoxyProxy** บน Firefox แล้วชี้ Proxy ไปที่ `127.0.0.1:8080`
-2. ดาวน์โหลดและติดตั้ง **Burp CA Certificate** (`http://burp` $ightarrow$ Settings $ightarrow$ Import Certificate)
+2. ดาวน์โหลดและติดตั้ง **Burp CA Certificate** (`http://burp` $
+ightarrow$ Settings $
+ightarrow$ Import Certificate)
 3. ใช้ **Burp Repeater (`Ctrl + R`)** เพื่อปรับแต่ง Header/Payload ส่งซ้ำทดสอบช่องโหว่
 
 ---

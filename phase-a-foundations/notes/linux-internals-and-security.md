@@ -8,16 +8,16 @@
 ## 📑 Core Modules Overview
 
 ### หมวดที่ 1: System Internals & Permissions
-- [x] [[#Module 01: Security Philosophy & Architecture|Module 01: ปรัชญาและโครงสร้างความปลอดภัยของ Linux]]
-- [x] [[#Module 02: Inodes & Filesystem Structure|Module 02: Inodes, Hardlinks vs Symlinks]]
-- [x] [[#Module 03: Network Interfaces & Configuration|Module 03: Network Interfaces, Routing Table & DNS]]
-- [x] [[#Module 04: Source Compilation & Toolchain Build|Module 04: การคอมไพล์เครื่องมือจาก Source Code]]
-- [x] [[#Module 05: Kernel Modules & Environment Tuning|Module 05: Loadable Kernel Modules (LKM) & Environment]]
-- [x] [[#Module 06: Special Permissions & Text Processing|Module 06: SUID/SGID, Sticky Bit & awk, sed, grep]]
+- [x] [Module 01: ปรัชญาและโครงสร้างความปลอดภัยของ Linux](#module-01-security-philosophy--architecture)
+- [x] [Module 02: Inodes, Hardlinks vs Symlinks](#module-02-inodes--filesystem-structure)
+- [x] [Module 03: Network Interfaces, Routing Table & DNS](#module-03-network-interfaces--configuration)
+- [x] [Module 04: การคอมไพล์เครื่องมือจาก Source Code](#module-04-source-compilation--toolchain-build)
+- [x] [Module 05: Loadable Kernel Modules (LKM) & Environment](#module-05-kernel-modules--environment-tuning)
+- [x] [Module 06: SUID/SGID, Sticky Bit & awk, sed, grep](#module-06-special-permissions--text-processing)
 
 ### หมวดที่ 2: System Boot & History Auditing
-- [x] [[#Module 07: Bootloader & Partitioning Mechanics|Module 07: โครงสร้าง Bootloader & MBR/GPT Partitioning]]
-- [x] [[#Module 08: Shell History Audit & Forensic Control|Module 08: Shell History Management & Reverse Search]]
+- [x] [Module 07: โครงสร้าง Bootloader & MBR/GPT Partitioning](#module-07-bootloader--partitioning-mechanics)
+- [x] [Module 08: Shell History Management & Reverse Search](#module-08-shell-history-audit--forensic-control)
 
 ---
 

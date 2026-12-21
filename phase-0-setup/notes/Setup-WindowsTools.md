@@ -67,7 +67,7 @@ choco install wireshark nmap burp-suite-free-edition sysinternals -y
 | **Nmap** | Network Discovery & Port/Service Scanner | หากเรียกใน PowerShell ไม่เจอ ต้องเพิ่มเข้า `PATH` |
 | **Burp Suite (Free)** | Intercepting Web Proxy & Request Tampering | ใช้หนักใน Phase C (Web Pentesting) |
 | **Sysinternals Suite** | `Process Explorer`, `Autoruns`, `TCPView`, `Strings` | เครื่องมือเจาะ/ตรวจสอบ Windows Internals & Forensics |
-| **VirtualBox** | Hypervisor สำหรับรัน Kali Linux & Target VMs | ดูคู่มือแยกที่ [[Setup-VirtualBox]] |
+| **VirtualBox** | Hypervisor สำหรับรัน Kali Linux & Target VMs | ดูคู่มือแยกที่ [Setup-VirtualBox](Setup-VirtualBox.md) |
 
 > **⚠️ กฎเหล็ก OPSEC / ขอบเขต:** ห้ามใช้ `nmap` หรือเครื่องมือสแกนยิงใส่วง LAN หอพักหรือระบบที่ไม่ได้รับอนุญาตเด็ดขาด — ใช้เฉพาะใน Isolated VirtualBox Network หรือแพลตฟอร์มที่มี Scope อนุญาต (TryHackMe / HackTheBox) เท่านั้น
 

@@ -7,9 +7,9 @@
 
 ## 📑 Core Modules Overview
 
-- [ ] [[#Module 01: Hash Architecture & GPU Acceleration|Module 01: Hash Architecture & GPU Acceleration]]
-- [ ] [[#Module 02: Hashcat Attack Modes & Rules Engine|Module 02: Attack Modes (-a 0, -a 3) & Rules Engine]]
-- [ ] [[#Module 03: Modern Wi-Fi PMKID Mode 22000|Module 03: WPA2/3 Mode 22000 & Cloud Cracking]]
+- [ ] [Module 01: Hash Architecture & GPU Acceleration](#module-01-hash-architecture--gpu-acceleration)
+- [ ] [Module 02: Attack Modes (-a 0, -a 3) & Rules Engine](#module-02-hashcat-attack-modes--rules-engine)
+- [ ] [Module 03: WPA2/3 Mode 22000 & Cloud Cracking](#module-03-modern-wi-fi-pmkid-mode-22000)
 
 ---
 

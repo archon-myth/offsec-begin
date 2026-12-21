@@ -7,11 +7,11 @@
 
 ## 📑 Core Modules Overview
 
-- [x] [[#Module 01: IPv4 Addressing & Subnetting|Module 01: Subnetting Masterclass & Binary Addressing]]
-- [x] [[#Module 02: Layer 2 vs Layer 3 Mechanics|Module 02: Switches, Routers & Default Gateway]]
-- [x] [[#Module 03: TCP 3-Way Handshake Deep Dive|Module 03: Wire Analysis (SYN, ACK, FIN, Window Size)]]
-- [x] [[#Module 04: ARP Protocol & MITM Analysis|Module 04: ARP Poisoning & Cleartext Traffic Sniffing]]
-- [x] [[#Module 05: Port Scanning Wire Signatures|Module 05: Nmap Scan Signatures on Wireshark (SYN vs Connect)]]
+- [x] [Module 01: Subnetting Masterclass & Binary Addressing](#module-01-ipv4-addressing--subnetting)
+- [x] [Module 02: Switches, Routers & Default Gateway](#module-02-layer-2-vs-layer-3-mechanics)
+- [x] [Module 03: Wire Analysis (SYN, ACK, FIN, Window Size)](#module-03-tcp-3-way-handshake-deep-dive)
+- [x] [Module 04: ARP Poisoning & Cleartext Traffic Sniffing](#module-04-arp-protocol--mitm-analysis)
+- [x] [Module 05: Nmap Scan Signatures on Wireshark (SYN vs Connect)](#module-05-port-scanning-wire-signatures)
 
 ---
 

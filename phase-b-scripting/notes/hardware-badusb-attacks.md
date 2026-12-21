@@ -7,9 +7,9 @@
 
 ## 📑 Core Modules Overview
 
-- [ ] [[#Module 01: Physical Security & HID Trust Model|Module 01: Physical Security & HID Trust Model]]
-- [ ] [[#Module 02: DuckyScript Payloads & Execution|Module 02: DuckyScript Payloads & Execution]]
-- [ ] [[#Module 03: Hardware Attack Mitigations|Module 03: Hot-plug Attack Mitigations]]
+- [ ] [Module 01: Physical Security & HID Trust Model](#module-01-physical-security--hid-trust-model)
+- [ ] [Module 02: DuckyScript Payloads & Execution](#module-02-duckyscript-payloads--execution)
+- [ ] [Module 03: Hot-plug Attack Mitigations](#module-03-hardware-attack-mitigations)
 
 ---
 

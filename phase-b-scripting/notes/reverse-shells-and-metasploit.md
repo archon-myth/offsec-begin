@@ -7,10 +7,10 @@
 
 ## 📑 Core Modules Overview
 
-- [ ] [[#Module 01: Reverse Shells vs Bind Shells Mechanics|Module 01: Reverse Shells vs Bind Shells]]
-- [ ] [[#Module 02: Shell Stabilization & TTY Upgrade|Module 02: TTY Shell Stabilization]]
-- [ ] [[#Module 03: Metasploit Framework Exploitation|Module 03: Metasploit Framework & Payloads]]
-- [ ] [[#Module 04: Meterpreter Post-Exploitation|Module 04: Meterpreter Post-Exploitation]]
+- [ ] [Module 01: Reverse Shells vs Bind Shells](#module-01-reverse-shells-vs-bind-shells-mechanics)
+- [ ] [Module 02: TTY Shell Stabilization](#module-02-shell-stabilization--tty-upgrade)
+- [ ] [Module 03: Metasploit Framework & Payloads](#module-03-metasploit-framework-exploitation)
+- [ ] [Module 04: Meterpreter Post-Exploitation](#module-04-meterpreter-post-exploitation)
 
 ---
 

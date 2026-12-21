@@ -7,11 +7,11 @@
 
 ## 📑 Core Modules Overview
 
-- [x] [[#Module 01: Shebang, Permissions & First Script|Module 01: Shebang, Permissions & First Script]]
-- [x] [[#Module 02: Variables, User Input & CLI Arguments|Module 02: Variables & Arguments ($1, $@)]]
-- [x] [[#Module 03: Environment Variables & Arithmetic|Module 03: Environment Variables & Math Operations]]
-- [x] [[#Module 04: Conditionals & Flow Control|Module 04: if, elif, case Flow Control (Game Engine)]]
-- [x] [[#Module 05: Loops & Automation Iteration|Module 05: while, until, for Loops (Network Scanner)]]
+- [x] [Module 01: Shebang, Permissions & First Script](#module-01-shebang-permissions--first-script)
+- [x] [Module 02: Variables & Arguments ($1, $@)](#module-02-variables-user-input--cli-arguments)
+- [x] [Module 03: Environment Variables & Math Operations](#module-03-environment-variables--arithmetic)
+- [x] [Module 04: if, elif, case Flow Control (Game Engine)](#module-04-conditionals--flow-control)
+- [x] [Module 05: while, until, for Loops (Network Scanner)](#module-05-loops--automation-iteration)
 
 ---
 

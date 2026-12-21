@@ -7,16 +7,16 @@
 
 ## 📑 Core Modules Overview
 
-- [x] [[#Module 01: Linux CLI Philosophy & Navigation|Module 01: ปรัชญา Linux & เริ่มต้น CLI]]
-- [x] [[#Module 02: Linux Filesystem Hierarchy|Module 02: โครงสร้าง Filesystem Hierarchy]]
-- [x] [[#Module 03: System Manuals & Troubleshooting|Module 03: การใช้ man, --help และการแก้ปัญหา]]
-- [x] [[#Module 04: User Privileges & Sudoers Architecture|Module 04: Users, Groups & สิทธิ์ Sudo]]
-- [x] [[#Module 05: Package Management & Tool Installations|Module 05: Package Management (apt, dpkg, git, pip)]]
-- [x] [[#Module 06: Systemd Services & Daemon Management|Module 06: ควบคุม Systemd Services]]
-- [x] [[#Module 07: Process Monitoring & Signal Handling|Module 07: Process Management & Signals]]
-- [x] [[#Module 08: Lightweight Web Services & HTTP Querying|Module 08: Web Server & curl]]
-- [x] [[#Module 09: Terminal Productive Workflows & Aliases|Module 09: คีย์ลัด Terminal และเทคนิคคำสั่ง]]
-- [x] [[#Module 10: System Diagnostic Breakdown & Recovery|Module 10: การวิเคราะห์และกู้คืนเมื่อระบบพัง]]
+- [x] [Module 01: ปรัชญา Linux & เริ่มต้น CLI](#module-01-linux-cli-philosophy--navigation)
+- [x] [Module 02: โครงสร้าง Filesystem Hierarchy](#module-02-linux-filesystem-hierarchy)
+- [x] [Module 03: การใช้ man, --help และการแก้ปัญหา](#module-03-system-manuals--troubleshooting)
+- [x] [Module 04: Users, Groups & สิทธิ์ Sudo](#module-04-user-privileges--sudoers-architecture)
+- [x] [Module 05: Package Management (apt, dpkg, git, pip)](#module-05-package-management--tool-installations)
+- [x] [Module 06: ควบคุม Systemd Services](#module-06-systemd-services--daemon-management)
+- [x] [Module 07: Process Management & Signals](#module-07-process-monitoring--signal-handling)
+- [x] [Module 08: Web Server & curl](#module-08-lightweight-web-services--http-querying)
+- [x] [Module 09: คีย์ลัด Terminal และเทคนิคคำสั่ง](#module-09-terminal-productive-workflows--aliases)
+- [x] [Module 10: การวิเคราะห์และกู้คืนเมื่อระบบพัง](#module-10-system-diagnostic-breakdown--recovery)
 
 ---
 

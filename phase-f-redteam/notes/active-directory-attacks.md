@@ -7,9 +7,9 @@
 
 ## 📑 Core Modules Overview
 
-- [ ] [[#Module 01: Windows Domain & AD DS Architecture|Module 01: Windows Domain & AD DS Architecture]]
-- [ ] [[#Module 02: Kerberos Protocol & Authentication Flow|Module 02: Kerberos Protocol & Authentication Flow]]
-- [ ] [[#Module 03: Kerberoasting Attack Methodology|Module 03: Kerberoasting Attack Methodology]]
+- [ ] [Module 01: Windows Domain & AD DS Architecture](#module-01-windows-domain--ad-ds-architecture)
+- [ ] [Module 02: Kerberos Protocol & Authentication Flow](#module-02-kerberos-protocol--authentication-flow)
+- [ ] [Module 03: Kerberoasting Attack Methodology](#module-03-kerberoasting-attack-methodology)
 
 ---
 
@@ -22,11 +22,16 @@
 ## Module 02: Kerberos Protocol & Authentication Flow
 - **Status:** ⏳ Not Started
 - **Core Concept:** กลไกตั๋ว Kerberos:
-  1. `AS-REQ` $ightarrow$ ขอตั๋ว TGT จาก Key Distribution Center (KDC)
-  2. `AS-REP` $ightarrow$ KDC ส่ง Ticket Granting Ticket (TGT) กลับมา
-  3. `TGS-REQ` $ightarrow$ ส่ง TGT ไปขอ Ticket สำหรับ Service เฉพาะ (TGS)
-  4. `TGS-REP` $ightarrow$ KDC ส่ง TGS ที่เข้ารหัสด้วย Password Hash ของ Service Account นั้น
-  5. `AP-REQ` $ightarrow$ นำ TGS ไปยื่นต่อ Service เพื่อเข้าใช้งาน
+  1. `AS-REQ` $
+ightarrow$ ขอตั๋ว TGT จาก Key Distribution Center (KDC)
+  2. `AS-REP` $
+ightarrow$ KDC ส่ง Ticket Granting Ticket (TGT) กลับมา
+  3. `TGS-REQ` $
+ightarrow$ ส่ง TGT ไปขอ Ticket สำหรับ Service เฉพาะ (TGS)
+  4. `TGS-REP` $
+ightarrow$ KDC ส่ง TGS ที่เข้ารหัสด้วย Password Hash ของ Service Account นั้น
+  5. `AP-REQ` $
+ightarrow$ นำ TGS ไปยื่นต่อ Service เพื่อเข้าใช้งาน
 
 ---
 
